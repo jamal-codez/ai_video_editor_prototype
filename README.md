@@ -69,7 +69,7 @@ ai_video_editor_prototype/
 
 ### Clone the repo
 ```bash
-git clone https://github.com/yourusername/ai_video_editor_prototype.git
+git clone https://github.com/jamal-codez/ai_video_editor_prototype.git
 cd ai_video_editor_prototype
 pip install -r requirements.txt
 
