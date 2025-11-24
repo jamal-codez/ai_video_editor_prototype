@@ -1,0 +1,6 @@
+# Placeholder "media" file (text) for local demo runs.
+# Replace with real video files (MP4, MOV) when testing real transcription or FCPXML export.
+# This placeholder is intentionally a text file so the repo remains small and runnable.
+
+This is a demo A-roll placeholder used to exercise pipeline stages without real media.
+

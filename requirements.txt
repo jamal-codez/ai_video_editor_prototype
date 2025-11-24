@@ -1,0 +1,23 @@
+torch
+transformers
+whisperx
+ffmpeg-python
+pymediainfo
+
+# CLIP + Embeddings
+clip-by-openai
+numpy
+scipy
+
+# LLM Integration
+openai
+
+# Utilities
+tqdm
+python-dotenv
+
+# XML / FCPXML Handling
+xmltodict
+
+# Testing
+pytest

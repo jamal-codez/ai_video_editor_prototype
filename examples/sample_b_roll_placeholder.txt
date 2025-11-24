@@ -1,0 +1,6 @@
+# Placeholder "B-roll" items (filenames are used by the filename-matching fallback).
+# In real usage, replace with real video files like b_roll_city_traffic.mp4 or beach_shots.mov
+
+city_b_roll_traffic_01.mp4
+office_interior_b_roll_02.mp4
+interview_room_b_roll_03.mp4
